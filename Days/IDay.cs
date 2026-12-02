@@ -1,4 +1,4 @@
-namespace AdventOfCode_2026.Days;
+namespace AdventOfCode2026.Days;
 
 public interface IDay
 {

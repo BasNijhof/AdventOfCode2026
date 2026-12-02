@@ -1,4 +1,4 @@
-﻿using AdventOfCode_2026.Days;
+﻿using AdventOfCode2026.Days;
 
 if (args.Length == 0 ||
     !int.TryParse(args[0], out int day) ||

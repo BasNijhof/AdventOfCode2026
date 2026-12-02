@@ -1,6 +1,6 @@
-//Day template
+//Day 01
 
-namespace AdventOfCode_2026.Days;
+namespace AdventOfCode2026.Days;
 
 public class Day01 : IDay
 {
