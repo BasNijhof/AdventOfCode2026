@@ -1,0 +1,7 @@
+{
+    "name": "Debug Day 03",
+    "type": "dotnet",
+    "request": "launch",
+    "projectPath": "${workspaceFolder}/AdventOfCode2026.csproj",
+    "args": ["3"]
+}
