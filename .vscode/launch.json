@@ -1,7 +1,16 @@
 {
-    "name": "Debug Day 03",
-    "type": "dotnet",
-    "request": "launch",
-    "projectPath": "${workspaceFolder}/AdventOfCode2026.csproj",
-    "args": ["3"]
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug Advent of Code",
+            "type": "coreclr",
+            "request": "launch",
+            "preLaunchTask": "build",
+            "program": "${workspaceFolder}/bin/Debug/net11.0/AdventOfCode2026.dll",
+            "args": ["6"],
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal",
+            "stopAtEntry": false
+        }
+    ]
 }
